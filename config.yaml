@@ -1,0 +1,46 @@
+server:
+  port: 8080
+  read_timeout: 15s
+  write_timeout: 15s
+  idle_timeout: 60s
+  environment: development
+
+database:
+  host: localhost
+  port: 5432
+  user: postgres
+  password: postgres
+  name: auth_core_db
+  ssl_mode: disable
+  max_open_conns: 25
+  max_idle_conns: 5
+  conn_max_lifetime: 5m
+  conn_max_idle_time: 5m
+
+jwt:
+  access_secret: your-super-secret-access-key-min-32-chars
+  refresh_secret: your-super-secret-refresh-key-min-32-chars
+  access_token_duration: 15m
+  refresh_token_duration: 720h
+  issuer: auth-core-service
+
+auth:
+  argon2_memory: 65536
+  argon2_iterations: 3
+  argon2_parallelism: 2
+  argon2_salt_length: 16
+  argon2_key_length: 32
+  password_min_length: 8
+  max_login_attempts: 5
+  lockout_duration: 15m
+  email_token_expiry: 30m
+  reset_token_expiry: 15m
+
+email:
+  smtp_host: smtp.mailtrap.io
+  smtp_port: 587
+  smtp_user: ""
+  smtp_password: ""
+  from_email: noreply@authcore.local
+  from_name: Auth Core Service
+  base_url: http://localhost:8080

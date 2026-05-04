@@ -1,0 +1,68 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+auth-core-service
+main
+
+# Test binary
+*.test
+
+# Output of go coverage
+*.out
+coverage.html
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# Config with secrets (keep config.yaml as template)
+config.local.yaml
+config.production.yaml
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+
+# Build output
+bin/
+dist/
+build/
+
+# Wire generated files (optional - some prefer to commit these)
+# wire_gen.go
+
+# Test cache
+.gocache/
+
+# Air (hot reload)
+tmp/
+
+# Database
+*.db
+*.sqlite
